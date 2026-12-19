@@ -1,5 +1,5 @@
-/* Mount Wellness — build 20261213-000601 */
-const CACHE = 'mount-wellness-20261213-000601';
+/* Mount Wellness — build 20261219-122838 */
+const CACHE = 'mount-wellness-20261219-122838';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png'
